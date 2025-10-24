@@ -4,7 +4,7 @@ services:
     container_name: sgu-database
     environment:
       MYSQL_ROOT_PASSWORD: michifus7
-      MYSQL_DATABASE: sggu-database
+      MYSQL_DATABASE: sgu-database
 
     ports:
       - "3307:3306"
