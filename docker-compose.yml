@@ -15,7 +15,7 @@ services:
     restart: unless-stopped
 
   frontend:
-    image: client:latest
+    image: client:1.0-sgu
     build: 
       context: ./client
       args:
@@ -32,7 +32,7 @@ services:
       - database
 
   backend:
-    image: server:latest
+    image: server:1.0-sgu
     build: 
       context: ./server
     container_name: sgu-backend
